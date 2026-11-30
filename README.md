@@ -20,7 +20,7 @@ A two-character arcade game built with Python and Pygame Zero.
 
 ## Requirements
 
-- Python
+- Python 3.13
 - Pygame Zero
 
 ## Run
